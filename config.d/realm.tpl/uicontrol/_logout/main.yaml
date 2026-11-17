@@ -1,0 +1,11 @@
+- label: I18N_OPENXPKI_UI_MENU_LOGIN
+  page: login
+  icon: glyphicon-log-in
+
+- label: I18N_OPENXPKI_UI_MENU_REALM_SELECTION
+  url: /webui/index/#
+  icon: glyphicon-tower
+
+- label: I18N_OPENXPKI_UI_CLEAR_LOGIN
+  page: logout
+  icon: glyphicon-eject
