@@ -18,6 +18,7 @@ state:
 
     REJECTED:
         output:
+         - server
          - error_code
          - signer_cert
          - signer_chain
@@ -32,6 +33,7 @@ state:
 
     SUCCESS:
         output:
+         - server
          - signer_cert
          - signer_chain
          - signer_trusted

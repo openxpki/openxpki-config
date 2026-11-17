@@ -14,7 +14,6 @@ state:
         action:
           - global_noop > PENDING_USER ? !global_is_automated_request
           - global_noop2 > CHECK_APPROVALS ? global_is_automated_request
-          - global_check_authorized_signer > CHECK_APPROVALS ? global_is_automated_request global_is_signed_request
 
     CHECK_APPROVALS:
         autorun: 1
@@ -261,7 +260,6 @@ condition:
         param:
             condition1: is_autoapproval
             condition2: is_approved_raop
-            condition3: global_is_signer_signature_valid
 
     is_approved_raop:
         class: OpenXPKI::Server::Workflow::Condition::Approved

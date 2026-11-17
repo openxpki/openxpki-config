@@ -39,10 +39,10 @@ policy:
     allow_anon_enroll: 0
 
     # Approval
-    # If not autoapproved, allow opeerator to add approval by hand
+    # If not autoapproved, allow operator to add approval by hand
     allow_man_approv: 1
 
-    # if the eligibiliyt check failed the first time
+    # if the eligibility check failed the first time
     # show a button to run a recheck (Workflow goes to PENDING)
     allow_eligibility_recheck: 0
 

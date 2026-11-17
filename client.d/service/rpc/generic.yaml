@@ -60,6 +60,7 @@ TestConnection:
       - signer_chain
       - server
     output:
+      - server
       - signer_cert
       - signer_chain
       - signer_trusted

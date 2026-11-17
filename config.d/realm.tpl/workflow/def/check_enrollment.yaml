@@ -34,6 +34,8 @@ action:
         input:
          - pkcs10
          - transaction_id
+        validator:
+         - global_pkcs10_valid
 
     calculate_transaction_id:
         class: OpenXPKI::Server::Workflow::Activity::Tools::SetContext

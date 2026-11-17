@@ -164,7 +164,7 @@ state:
         description: I18N_OPENXPKI_UI_WORKFLOW_STATE_POLICY_VIOLATION_DESC
         action:
           - reevaluate_policy > AUTHORIZED
-          - override_policy > START_APPROVAL
+          - override_policy > START_APPROVAL ? global_is_operator
           - reject_request notify_request_rejected global_set_error_rejected > FAILURE
         output:
           - error_code

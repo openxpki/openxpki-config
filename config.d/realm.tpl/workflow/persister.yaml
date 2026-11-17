@@ -1,8 +1,15 @@
+# "mode: inline" stores the workflow context as JSON in the workflow
+# table instead of one row per context item. It requires database
+# schema version 5 or later (see contrib/sql/UPGRADE.md), the server
+# refuses to start with an older schema.
+
 OpenXPKI:
     class: OpenXPKI::Server::Workflow::Persister::DBI
+    #mode: inline
 
 Volatile:
     class: OpenXPKI::Server::Workflow::Persister::Null
 
 NoHistory:
     class: OpenXPKI::Server::Workflow::Persister::NoHistory
+    #mode: inline
