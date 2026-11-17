@@ -790,6 +790,7 @@ field:
     _url_params:
         name: _url_params
         type: text
+        isa: HashRef[Str]
         required: 0
 
     is_replace:
@@ -817,10 +818,12 @@ field:
     profile:
         name: profile
         type: server
+        isa: Ident
 
     signature:
         name: signature
         type: server
+        isa: PEM
 
 acl:
     Anonymous:

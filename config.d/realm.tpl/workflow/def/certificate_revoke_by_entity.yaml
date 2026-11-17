@@ -165,6 +165,7 @@ field:
     entity:
         label: I18N_OPENXPKI_UI_WORKFLOW_FIELD_ENTITY_LABEL
         name: entity
+        isa: SingleLine
         required: 1
 
     cert_identifier_list:

@@ -168,6 +168,7 @@ field:
         label: I18N_OPENXPKI_UI_WORKFLOW_FIELD_CERTIFICATE_IDENTIFIER_LIST_LABEL
         name: cert_identifier_list
         type: uploadarea
+        isa: Str
         placeholder: I18N_OPENXPKI_UI_WORKFLOW_FIELD_CERTIFICATE_IDENTIFIER_LIST_PLACEHOLDER
         format: linklist
         preamble: Subject / Status / Identifier

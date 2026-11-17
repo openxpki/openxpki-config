@@ -185,6 +185,7 @@ field:
     cert_identifier_hidden:
         name: cert_identifier
         type: hidden
+        isa: CertIdentifier
 
     download:
         label: I18N_OPENXPKI_UI_EXPORT_PRIVATEKEY_FILENAME_LABEL
@@ -196,6 +197,7 @@ field:
     alias:
         name: alias
         type: text
+        isa: SingleLine
         label: I18N_OPENXPKI_UI_EXPORT_PRIVATEKEY_ALIAS_LABEL
         description: I18N_OPENXPKI_UI_EXPORT_PRIVATEKEY_ALIAS_DESC
         placeholder: I18N_OPENXPKI_UI_EXPORT_PRIVATEKEY_ALIAS_PLACEHOLDER
@@ -203,6 +205,7 @@ field:
     _password:
         name: _password
         type: password
+        isa: Str
         required: 1
         label: I18N_OPENXPKI_UI_EXPORT_PRIVATEKEY_PASSWORD_LABEL
         description: I18N_OPENXPKI_UI_EXPORT_PRIVATEKEY_PASSWORD_DESC
@@ -210,6 +213,7 @@ field:
     _export_password:
         name: _export_password
         type: passwordverify
+        isa: Str
         required: 0
         label: I18N_OPENXPKI_UI_EXPORT_PRIVATEKEY_EXPORT_PASSWORD_LABEL
         description: I18N_OPENXPKI_UI_EXPORT_PRIVATEKEY_EXPORT_PASSWORD_DESC
@@ -218,6 +222,7 @@ field:
     unencrypted:
         name: unencrypted
         type: bool
+        isa: Bool
         label: I18N_OPENXPKI_UI_EXPORT_PRIVATEKEY_UNENCRYPTED_LABEL
         description: I18N_OPENXPKI_UI_EXPORT_PRIVATEKEY_UNENCRYPTED_DESC
 

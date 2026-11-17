@@ -6,3 +6,4 @@ tooltip: I18N_OPENXPKI_UI_WORKFLOW_FIELD_NOTBEFORE_TOOLTIP
 type: datetime
 format: timestamp
 required: 0
+isa: SingleLine

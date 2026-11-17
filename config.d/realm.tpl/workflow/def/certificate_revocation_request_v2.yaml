@@ -292,6 +292,7 @@ field:
         label: I18N_OPENXPKI_UI_WORKFLOW_FIELD_CRR_INFO_LABEL
         name: crr_info
         type: server
+        isa: Str
         required: 0
 
     flag_auto_approval:
@@ -299,6 +300,7 @@ field:
         name: flag_auto_approval
         description: I18N_OPENXPKI_UI_WORKFLOW_FIELD_FLAG_CRR_AUTO_APPROVAL_DESC
         type: server
+        isa: Bool
         required: 0
 
     delay_revocation_time:
@@ -308,6 +310,7 @@ field:
         placeholder: I18N_OPENXPKI_UI_WORKFLOW_FIELD_DELAY_REVOCATION_PLACEHOLDER
         tooltip: I18N_OPENXPKI_UI_WORKFLOW_FIELD_DELAY_REVOCATION_TOOLTIP
         type: datetime
+        isa: SingleLine
         format: timestamp
         required: 0
 
@@ -316,6 +319,7 @@ field:
         name: server
         description: I18N_OPENXPKI_UI_WORKFLOW_FIELD_SERVER_DESC
         type: server
+        isa: Ident
         required: 0
 
     signer_cert:
@@ -324,11 +328,13 @@ field:
         description: I18N_OPENXPKI_UI_WORKFLOW_FIELD_SIGNER_CERT_DESC
         required: 0
         type: server
+        isa: PEM
 
     creator:
         name: creator
         required: 0
         type: server
+        isa: SingleLine
 
 acl:
     Anonymous:

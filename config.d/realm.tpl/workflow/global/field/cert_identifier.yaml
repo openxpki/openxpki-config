@@ -4,7 +4,7 @@ description: I18N_OPENXPKI_UI_WORKFLOW_FIELD_CERT_IDENTIFIER_DESC
 placeholder: I18N_OPENXPKI_UI_WORKFLOW_FIELD_CERT_IDENTIFIER_PLACEHOLDER
 tooltip: I18N_OPENXPKI_UI_WORKFLOW_FIELD_CERT_IDENTIFIER_TOOLTIP
 type: cert_identifier
-api_type: Str
+isa: CertIdentifier
 match: \A[\w-]{27}\z
 required: 1
 template: "[% IF value %][% USE Certificate %][% value %]<br/>[% Certificate.body(value, 'subject') %][% END %]"

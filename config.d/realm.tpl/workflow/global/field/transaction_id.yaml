@@ -4,7 +4,7 @@ description: I18N_OPENXPKI_UI_WORKFLOW_FIELD_TRANSACTION_ID_DESC
 placeholder: d2b5848880cdb8bdac5cfe01adbe50c475fc00e8
 required: 0
 type: text
-api_type: Str
+isa: SingleLine
 # Support word character prefix and suffix using a colon
 # Support hashes with upper and lowercase hex
 # Support base64url encoded UUIDs for ACME Orders

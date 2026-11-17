@@ -3,4 +3,5 @@ name: interface
 description: I18N_OPENXPKI_UI_WORKFLOW_FIELD_SERVER_INTERFACE_DESC
 type: server
 required: 0
+isa: Word
 

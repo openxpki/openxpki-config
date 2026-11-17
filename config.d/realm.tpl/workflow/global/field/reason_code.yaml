@@ -20,6 +20,6 @@ option:
        label: I18N_OPENXPKI_UI_WORKFLOW_FIELD_REASON_CODE_OPTION_SUPERSEDED
      - value: cessationOfOperation
        label: I18N_OPENXPKI_UI_WORKFLOW_FIELD_REASON_CODE_OPTION_CESSATIONOFOPERATION
-api_type: Str
+isa: Word
 match: \A(unspecified|keyCompromise|CACompromise|affiliationChanged|superseded|cessationOfOperation)\z
 

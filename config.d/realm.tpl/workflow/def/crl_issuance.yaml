@@ -119,6 +119,7 @@ field:
         description: I18N_OPENXPKI_UI_WORKFLOW_FIELD_FORCE_ISSUE_DESC
         tooltip: I18N_OPENXPKI_UI_WORKFLOW_FIELD_FORCE_ISSUE_TOOLTIP
         type: bool
+        isa: Bool
         required: 0
 
     crl_list:
@@ -136,11 +137,13 @@ field:
         name: ca_alias
         label: I18N_OPENXPKI_UI_WORKFLOW_FIELD_CA_ALIAS_LABEL
         type: server
+        isa: AlphaPunct
 
     crl_profile:
         name: crl_profile
         label: I18N_OPENXPKI_UI_WORKFLOW_FIELD_CRL_PROFILE_LABEL
         type: server
+        isa: Ident
 
 acl:
     Anonymous:

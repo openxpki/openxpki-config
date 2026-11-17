@@ -83,6 +83,7 @@ field:
     ca_alias:
         name: ca_alias
         type: text
+        isa: AlphaPunct
 
 acl:
     CA Operator:

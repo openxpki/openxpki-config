@@ -69,6 +69,7 @@ field:
         required: 1
         default: info
         type: select
+        isa: Word
         option:
             item:
               - info
@@ -80,6 +81,7 @@ field:
         label: I18N_OPENXPKI_UI_WORKFLOW_MOTD_FIELD_MESSAGE_LABEL
         description: I18N_OPENXPKI_UI_WORKFLOW_MOTD_FIELD_MESSAGE_DESCRIPTION
         type: text
+        isa: SingleLine
         template: "[% IF value; value; ELSE; 'I18N_OPENXPKI_UI_WORKFLOW_MOTD_MESSAGE_REMOVED_LABEL'; END; %]"
 
     link:
@@ -89,6 +91,7 @@ field:
         placeholder: http://www.openxpki.org/motd
         required: 0
         type: text
+        isa: SingleLine
 
     role:
         name: role
@@ -96,6 +99,7 @@ field:
         description: I18N_OPENXPKI_UI_WORKFLOW_MOTD_FIELD_ROLE_DESCRIPTION
         required: 1
         type: select
+        isa: AlphaPunct
         option:
             item:
               - _any

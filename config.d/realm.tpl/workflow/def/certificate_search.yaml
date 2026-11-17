@@ -67,6 +67,10 @@ field:
         name: common_name
         required: 1
         type: server
+        isa: SingleLine
+
+    status:
+        isa: Word
 
 
 acl:

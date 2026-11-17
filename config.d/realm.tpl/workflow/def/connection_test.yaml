@@ -57,6 +57,16 @@ action:
             _map_rules: "[% context.interface %].[% context.server %].authorized_signer"
             allow_external_signer: 1
 
+field:
+    signer_in_current_realm:
+        isa: Bool
+
+    signer_subject:
+        isa: SingleLine
+
+    signer_subject_key_identifier:
+        isa: SingleLine
+
 acl:
     System:
         creator: any

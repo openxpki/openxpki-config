@@ -57,6 +57,7 @@ field:
     pkcs10:
         name: pkcs10
         type: server
+        isa: Str
 
 condition:
     has_request_pending:

@@ -95,21 +95,25 @@ field:
     sync:
         name: sync
         type: server
+        isa: Bool
         required: 0
 
     target:
         name: target
         type: server
+        isa: SingleLine
         required: 0
 
     prefix:
         name: prefix
         type: server
+        isa: SingleLine
         required: 0
 
     publish_key:
         name: publish_key
         type: server
+        isa: SingleLine
         required: 0
 
 acl:

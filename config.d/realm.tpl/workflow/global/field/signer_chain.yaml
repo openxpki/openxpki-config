@@ -3,4 +3,5 @@ name: signer_chain
 description: I18N_OPENXPKI_UI_WORKFLOW_FIELD_SIGNER_CHAIN_DESC
 required: 0
 type: server
+isa: ArrayRef[PEM]
 

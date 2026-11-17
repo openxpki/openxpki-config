@@ -81,6 +81,7 @@ field:
         description: I18N_OPENXPKI_UI_WORKFLOW_REPORT_FIELD_VALID_AT_DESCRIPTION
         required: 0
         type: datetime
+        isa: SingleLine
         format: timestamp
         default: now
 
@@ -91,12 +92,14 @@ field:
     target_filename:
         name: target_filename
         type: server
+        isa: SingleLine
         required: 0
 
     report_config:
         name: report_config
         label: I18N_OPENXPKI_UI_REPORT_CONFIG_LABEL
         type: select
+        isa: Ident
         option:
            item@: report
            mode: map

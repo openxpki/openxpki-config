@@ -119,6 +119,7 @@ field:
 
     cutoff_notafter:
         type: text
+        isa: SingleLine
         name: cutoff_notafter
 
 condition:

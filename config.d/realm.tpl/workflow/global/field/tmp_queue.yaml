@@ -1,4 +1,5 @@
 name: tmp_queue
 type: text
+isa: ArrayRef
 
 

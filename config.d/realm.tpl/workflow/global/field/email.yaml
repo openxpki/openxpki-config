@@ -7,4 +7,3 @@ match: \A [\w\+\.\-"'=\ ]+ \@ ([\w-]+\.)+(\w+)+ \z
 type: text
 format: email
 required: 0
-api_type: Str
