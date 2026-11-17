@@ -259,7 +259,7 @@ cat <<EOF > cli.yaml
 auth:
   admin:
     role: System
-    key: >
+    key: |
 $PUBKEY
 EOF
 
@@ -336,16 +336,22 @@ fi;
 
 # Setup the Webserver (this is usually already done by the package
 # installer but only if apache was installed before openxpki)
-a2enmod headers macro proxy proxy_http rewrite ssl || /bin/true
-a2ensite openxpki || /bin/true
-a2dissite 000-default default-ssl || /bin/true
+if command -v a2enmod >/dev/null; then
+    a2enmod headers macro proxy proxy_http rewrite ssl || /bin/true
+    a2ensite openxpki || /bin/true
+    a2dissite 000-default default-ssl || /bin/true
+else
+    echo "WARN: apache tools not installed - enable the site and modules manually!"
+fi
 
 if [ ! -e "/etc/openxpki/tls/chain" ]; then
     # shellcheck disable=SC2174
     mkdir -m755 -p /etc/openxpki/tls/chain
-    cp ca/cacert.pem /etc/openxpki/tls/chain/
+    cp ca/cacert.pem /etc/openxpki/tls/chain/rootca.crt
     cp issuingca.crt /etc/openxpki/tls/chain/
     c_rehash /etc/openxpki/tls/chain/
+    # bundle file for nginx
+    cat /etc/openxpki/tls/chain/*.crt > /etc/openxpki/tls/chain/bundle.pem
 fi
 
 if [ ! -e "/etc/openxpki/tls/endentity/openxpki.crt" ]; then
@@ -357,7 +363,12 @@ if [ ! -e "/etc/openxpki/tls/endentity/openxpki.crt" ]; then
     cat issuingca.crt >> /etc/openxpki/tls/endentity/openxpki.crt
     cp webserver.key /etc/openxpki/tls/private/openxpki.pem
     chmod 400 /etc/openxpki/tls/private/openxpki.pem
-    service apache2 restart
+    for webserver in apache2 nginx; do
+        if systemctl is-active --quiet $webserver; then
+            systemctl restart $webserver
+            break
+        fi
+    done
 fi
 
 cp issuingca.crt /etc/ssl/certs

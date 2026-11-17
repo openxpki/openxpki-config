@@ -12,7 +12,7 @@ You can find the schema for the supported database systems in `contrib/sql` - ch
 
 Place the connection details for the database in `config.d/system/database.yaml`.
 
-Note that the driver names are case sensitive: `MariaDB`, `MariaDB2`, `MySQL`, `PostgreSQL`, `Oracle`. The driver `MariaDB` should no longer be used, please use `MariaDB2` and install `libdbd-mysql-perl` as the corresponding driver library.
+Note that the driver names are case sensitive: use `MariaDB2` (install `libdbd-mariadb-perl` as the corresponding driver library) or `PostgreSQL`. The old driver `MariaDB` should no longer be used.
 
 ### Frontend Session Storage
 
